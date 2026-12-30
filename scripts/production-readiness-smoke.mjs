@@ -50,7 +50,7 @@ async function main() {
   await Promise.all(legacyMarketingPaths.map(async (path) => {
     const response = await expectStatus(path, [307, 308], { redirect: "manual" });
     assert(
-      (response.headers.get("location") || "").startsWith("https://www.mgpconsultoria.cl/super-precios"),
+      (response.headers.get("location") || "").startsWith("https://www.growthpartners.app/soluciones/pricing-intelligence"),
       `${path} no redirige al sitio comercial vigente`,
     );
   }));

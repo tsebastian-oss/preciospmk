@@ -1,6 +1,6 @@
 import type { NextConfig } from "next";
 
-const MGP_SUPER_PRECIOS = "https://www.mgpconsultoria.cl/super-precios";
+const MGP_SUPER_PRECIOS = "https://www.growthpartners.app/soluciones/pricing-intelligence";
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
